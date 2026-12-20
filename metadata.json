@@ -1,0 +1,6 @@
+{
+  "name": "VeriGlobe",
+  "description": "Global OTP verification prototype with mobile and email sign-in, 40+ country codes, authorized SMS/email provider integration, secure Demo Mode, multi-language support, rate limiting, and verification history dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
